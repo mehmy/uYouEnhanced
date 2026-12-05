@@ -23,7 +23,7 @@ on:
         type: string
       decrypted_youtube_url:
         description: "Direct URL of the decrypted YouTube IPA"
-        default: ""
+        default: "https://filebin.net/9epycb1mdocnpsbs/YouTube-decrypted.ipa"
         required: true
         type: string
       bundle_id:
